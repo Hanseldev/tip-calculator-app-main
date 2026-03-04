@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tip-calculator-app-main</title>
+  </head>
+  <body class="bg-grey-200 min-h-screen flex flex-col font-space-mono font-extrabold items-center md:justify-center">
+
+    <p class="h-1/6 w-fit self-center text-grey-500 flex flex-col text-4xl justify-center tracking-[0.5em] my-6">
+      <span class="block">SPLI</span>
+      <span class="block">TTER</span>
+    </p>
+    <div class="bg-white grid h-fit  rounded-t-4xl p-8 mt-auto w-full md:w-fit md:rounded-4xl lg:grid-cols-2 gap-x-8 md:mb-10 lg:mb-0 md:mt-0 lg:max-w-4/5  justify-center">
+
+      <form action="" class="flex flex-col gap-6 text-grey-500 mb-4">
+        <label for="bill">Bill</label>
+        <input type="text" name="bill" pattern="\d+" class="bg-[url(src/images/icon-dollar.svg)] bg-no-repeat bg-[1rem] js-bill bg-grey-50 p-4 rounded-md text-right text-2xl text-secondary-green focus:outline-none focus:border-2 focus:border-grey-400 placeholder:text-lg js-bill" placeholder="0" >
+        
+
+        Select Tip %
+        <div class="grid grid-cols-2 gap-4 lg:grid-cols-3 js-tip-options">
+          <button value="5" class="bg-secondary-green text-white p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200">5%</button>
+
+          <button value="10" class="bg-secondary-green text-white p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200">10%</button>
+
+          <button value="15" class="bg-secondary-green text-white p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200">15%</button>
+          
+          <button value="25" class="bg-secondary-green text-white p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200">25%</button>
+
+          <button value="50" class="bg-secondary-green text-white p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200">50%</button>
+      
+            <input type="text" name="custom" pattern="\d+" class="w-full bg-grey-50 p-4 rounded-md text-right text-2xl text-secondary-green focus:outline-none focus:border-2 focus:border-grey-400 placeholder:text-3xl placeholder:text-grey-500 lg:placeholder:text-xl js-custom" placeholder="Custom"/>
+        
+          
+
+        </div>
+        
+        <label for="people">Number of People</label>
+        <input type="text" name="people" pattern="\d+" class="bg-[url(src/images/icon-person.svg)] bg-no-repeat bg-[1rem] bg-grey-50 p-4 rounded-md text-right text-2xl text-secondary-green focus:outline-none focus:border-2 focus:border-grey-400 placeholder:text-lg js-people" placeholder="0" >
+        
+      </form>
+      
+      <div class="bg-secondary-green rounded-3xl p-6 grid grid-cols-2 items-center space-y-4">
+        <div class="text-white space-y-4">
+          <p>
+          Tip Amount
+          <span class="block">/ person</span>
+        </p>
+        <p>
+          Total
+          <span class="block">/ person</span>
+        </p>
+        </div>
+        <div class="space-y-4">
+          <p class="text-right text-primary-green text-4xl js-tip-per-person">$0.00</p>
+          <p class="text-right text-primary-green text-4xl js-total-per-person">$0.00</p>
+        </div>
+        
+
+        <input type="button" value="Reset" class="bg-grey-500 text-secondary-green p-4 rounded-md text-2xl cursor-pointer *:focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 focus:ring-offset-grey-200 col-span-2 js-btn-reset inactive ">
+        
+
+        
+      </div>
+
+      
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
